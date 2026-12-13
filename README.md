@@ -1,9 +1,3 @@
-# Network Security Labs
-
-## Русский
+# Лабораторные работы по сетевой безопасности
 
 Репозиторий для учебных лабораторных работ по Linux, компьютерным сетям и сетевой безопасности. Материалы пока не опубликованы.
-
-## English
-
-Repository for coursework in Linux, computer networking and network security. Lab materials have not yet been published.
